@@ -1,0 +1,78 @@
+# =========================================================================
+# (Maven / Gradle / Java generic)
+# =========================================================================
+# Ignora pastas de build em qualquer nível do projeto (essencial para multimódulos)
+**/target/
+**/build/
+**/out/
+
+# Arquivos de log e execução
+*.log
+logs/
+temp/
+
+# Se usar Maven Wrapper
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+
+# =========================================================================
+# (Essencial em Clean Arch para validar o Core)
+# =========================================================================
+*.clover
+**/target/site/jacoco/
+**/target/site/cobertura/
+*.exec
+.sonar/
+.pnpm-debug.log*
+
+# =========================================================================
+# (Docker / .env)
+# =========================================================================
+# Ignora credenciais e configurações locais de infraestrutura externa
+.env
+.env.local
+.env.*.local
+*.db
+*.sqlite
+
+# Se usar docker-compose para subir banco/filas localmente
+docker-compose.override.yml
+
+# =========================================================================
+# IDEs
+# =========================================================================
+
+### IntelliJ IDEA ###
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+### VS Code ###
+.vscode/
+!.vscode/extensions.json
+
+### Eclipse / STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache/
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# Evita que sujeiras do SO de outros devs entrem no repositório
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
